@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hey there, I'm CLCarpenter762 🧩
 
-<!--
-**CLCarpenter762/CLCarpenter762** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Freelance developer. Lifelong learner.
 
-Here are some ideas to get you started:
+> Hey there! Learning in public | Go ⚡ 📝
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you working on right now?**
+Building a local-first app; Around Espoo Finland.
+
+**Which languages do you speak?**
+Native Spanish, learning Danish.
+
+**What do you work with?**
+TypeScript & React, Kotlin, Rust & WebAssembly, Go & Docker, Bash, Kotlin & Android.
